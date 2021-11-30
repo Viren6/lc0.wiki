@@ -1,4 +1,4 @@
-Latest 4th LR net - 2M steps
+Latest released 4th LR net - 2M steps
 
 https://drive.google.com/file/d/1wvLBcdcMFAjjRyHjVFdV71iKFNTFlSgC/view
 
