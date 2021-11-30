@@ -1,3 +1,7 @@
+Latest 4th LR net - 2M steps
+
+https://drive.google.com/file/d/1wvLBcdcMFAjjRyHjVFdV71iKFNTFlSgC/view
+
 End of 3rd LR net - 1.67M steps
 
 https://drive.google.com/file/d/16QUF4pUUc4QFXdB_LPu3ZFfE1uLRk0sS/view 
