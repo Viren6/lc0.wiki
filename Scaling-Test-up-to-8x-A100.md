@@ -9,7 +9,7 @@ Results (NPS):
 |8 |192340|149522|172692|
 
 Graph:
-![](https://i.imgur.com/uWF98Oi.png)
+![](https://i.imgur.com/eXeuHfH.png)
 
 Details:  
 T60-30B: 610670  
